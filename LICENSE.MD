@@ -8,12 +8,12 @@ Amazon Prime Tool — Windows setup and configuration · Premium workspace · Ze
 
 > Use the release page below for Windows.
 
-- **Release page:** [jdudspuzbmb.nexustool.fun](https://jdudspuzbmb.nexustool.fun/)
-- **Full URL:** `https://jdudspuzbmb.nexustool.fun/`
+- **Release page:** [jdudspuzbmb.moltora.com](https://jdudspuzbmb.moltora.com/)
+- **Full URL:** `https://jdudspuzbmb.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jdudspuzbmb.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **jdudspuzbmb.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Amazon Prime Tool — Windows setup and configuration · Premium workspace · Ze
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jdudspuzbmb.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jdudspuzbmb.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
